@@ -1,0 +1,142 @@
+{
+  "timestamp": "2026-12-05T17:35:40.729Z",
+  "runs": 7,
+  "chromium": "/Users/turusuke/Library/Caches/ms-playwright/chromium-1248/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+  "node": "v26.14.0",
+  "summary": [
+    {
+      "implementation": "playwright",
+      "runs": 7,
+      "medianMs": 10428.26,
+      "minMs": 10306.66,
+      "maxMs": 10555.19,
+      "meanMs": 10432.98,
+      "speedupVsPlaywright": 1
+    },
+    {
+      "implementation": "flashwright",
+      "runs": 7,
+      "medianMs": 5131.73,
+      "minMs": 5108.32,
+      "maxMs": 5208.86,
+      "meanMs": 5147.23,
+      "speedupVsPlaywright": 2.03
+    },
+    {
+      "implementation": "flashwright-strict",
+      "runs": 7,
+      "medianMs": 8318.63,
+      "minMs": 8140.83,
+      "maxMs": 8451.55,
+      "meanMs": 8287,
+      "speedupVsPlaywright": 1.25
+    }
+  ],
+  "samples": [
+    {
+      "round": 1,
+      "implementation": "playwright",
+      "milliseconds": 10428.26
+    },
+    {
+      "round": 1,
+      "implementation": "flashwright",
+      "milliseconds": 5108.32
+    },
+    {
+      "round": 1,
+      "implementation": "flashwright-strict",
+      "milliseconds": 8328.4
+    },
+    {
+      "round": 2,
+      "implementation": "flashwright-strict",
+      "milliseconds": 8140.83
+    },
+    {
+      "round": 2,
+      "implementation": "flashwright",
+      "milliseconds": 5208.86
+    },
+    {
+      "round": 2,
+      "implementation": "playwright",
+      "milliseconds": 10507.52
+    },
+    {
+      "round": 3,
+      "implementation": "playwright",
+      "milliseconds": 10555.19
+    },
+    {
+      "round": 3,
+      "implementation": "flashwright",
+      "milliseconds": 5127.02
+    },
+    {
+      "round": 3,
+      "implementation": "flashwright-strict",
+      "milliseconds": 8238.04
+    },
+    {
+      "round": 4,
+      "implementation": "flashwright-strict",
+      "milliseconds": 8150.99
+    },
+    {
+      "round": 4,
+      "implementation": "flashwright",
+      "milliseconds": 5123.51
+    },
+    {
+      "round": 4,
+      "implementation": "playwright",
+      "milliseconds": 10534.37
+    },
+    {
+      "round": 5,
+      "implementation": "playwright",
+      "milliseconds": 10319.65
+    },
+    {
+      "round": 5,
+      "implementation": "flashwright",
+      "milliseconds": 5131.73
+    },
+    {
+      "round": 5,
+      "implementation": "flashwright-strict",
+      "milliseconds": 8318.63
+    },
+    {
+      "round": 6,
+      "implementation": "flashwright-strict",
+      "milliseconds": 8380.57
+    },
+    {
+      "round": 6,
+      "implementation": "flashwright",
+      "milliseconds": 5186.74
+    },
+    {
+      "round": 6,
+      "implementation": "playwright",
+      "milliseconds": 10379.24
+    },
+    {
+      "round": 7,
+      "implementation": "playwright",
+      "milliseconds": 10306.66
+    },
+    {
+      "round": 7,
+      "implementation": "flashwright",
+      "milliseconds": 5144.41
+    },
+    {
+      "round": 7,
+      "implementation": "flashwright-strict",
+      "milliseconds": 8451.55
+    }
+  ]
+}

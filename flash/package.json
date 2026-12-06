@@ -1,0 +1,8 @@
+{
+  "name": "flashwright-benchmark-flash",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "npm:flashwright-test@1.64.1-flashwright.12"
+  }
+}

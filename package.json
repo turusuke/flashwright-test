@@ -1,0 +1,19 @@
+{
+  "name": "flashwright-benchmark-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:demo": "vite build",
+    "install:bench": "npm install --prefix stock && npm install --prefix flash && npm --prefix flash exec playwright install chromium",
+    "demo": "npm run build:demo && node demo-server.mjs",
+    "bench": "npm run build:demo && node benchmark.mjs",
+    "bench:quick": "npm run build:demo && node benchmark.mjs --runs 3"
+  },
+  "dependencies": {
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^8.4.1"
+  }
+}
